@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2026-06-09 01:30:00",
+    "user": "MonitoringBot",
+    "message": "Database timeout alerts triggered on PROD-DB-01."
+  },
+  {
+    "timestamp": "2026-06-09 01:45:00",
+    "user": "Arun",
+    "message": "Multiple application services unable to retrieve records from database."
+  },
+  {
+    "timestamp": "2026-06-09 02:00:00",
+    "user": "Priya",
+    "message": "Database connection pool nearing maximum utilization."
+  },
+  {
+    "timestamp": "2026-06-09 03:10:00",
+    "user": "MonitoringBot",
+    "message": "CPU utilization exceeded 92% on APP-SERVER-03."
+  },
+  {
+    "timestamp": "2026-06-09 03:20:00",
+    "user": "Karthik",
+    "message": "Investigating abnormal CPU spike on Application Server."
+  },
+  {
+    "timestamp": "2026-06-09 04:15:00",
+    "user": "Nisha",
+    "message": "API Gateway routing issue identified."
+  },
+  {
+    "timestamp": "2026-06-09 04:30:00",
+    "user": "Nisha",
+    "message": "API Gateway restarted successfully and routing restored."
+  },
+  {
+    "timestamp": "2026-06-09 05:00:00",
+    "user": "MonitoringBot",
+    "message": "Database latency normalized after connection cleanup."
+  },
+  {
+    "timestamp": "2026-06-09 06:15:00",
+    "user": "SLA_Bot",
+    "message": "Continue monitoring database performance for recurrence."
+  }
+]

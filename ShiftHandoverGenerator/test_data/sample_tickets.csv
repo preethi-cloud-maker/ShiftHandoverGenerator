@@ -1,0 +1,5 @@
+ticket_id,status,priority,timestamp,description
+INC001,Open,Critical,2026-06-09 01:35:00,Production database timeout impacting multiple services
+INC002,Resolved,Medium,2026-06-09 04:35:00,API Gateway routing issue fixed after restart
+INC003,Open,Medium,2026-06-09 03:15:00,High CPU utilization observed on APP-SERVER-03
+INC004,Monitoring,Low,2026-06-09 06:20:00,Observe database performance trends after timeout incident
